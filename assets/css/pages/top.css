@@ -759,3 +759,17 @@
 .access-social a{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;width:120px;min-height:96px;padding:16px 12px;border:1px solid #e4d3b6;border-radius:12px;background:#faf8f2;text-decoration:none}
 .access-social img{width:28px;height:28px;object-fit:contain;flex-shrink:0}
 .access-social a:focus-visible{outline:2px solid #b59856;outline-offset:3px}
+
+.page-top .button--gold {
+  background-color:#8b733d;
+}
+.page-top main .eyebrow {
+  color:#806a38;
+}
+
+@media (hover: hover) {
+  .page-top a.button--gold:hover {
+    background-color:#806430;
+    border-color:#806430;
+  }
+}
